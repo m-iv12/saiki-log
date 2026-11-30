@@ -15040,5 +15040,19 @@
   "own": false,
   "game": "歌ってみた",
   "collabs": []
+ },
+ {
+  "id": "lLggTjnRo8c",
+  "title": "【誕生日配信】佐伯イッテツは生まれた！【にじさんじ／佐伯イッテツ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-01T11:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=lLggTjnRo8c",
+  "thumb": "https://i.ytimg.com/vi/lLggTjnRo8c/mqdefault.jpg?v=6b0cc779",
+  "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+  "own": true,
+  "game": "誕生日配信",
+  "collabs": []
  }
 ]
