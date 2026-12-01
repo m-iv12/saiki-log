@@ -13208,11 +13208,11 @@
   "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
   "channel_id": "UCy8P3o5XlMpJGQY4WugzdNA",
   "url": "https://www.youtube.com/watch?v=lLggTjnRo8c",
-  "thumb": "https://i.ytimg.com/vi/lLggTjnRo8c/mqdefault.jpg?v=6b0cc779",
+  "thumb": "https://i.ytimg.com/vi/lLggTjnRo8c/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-12-01T10:59:09Z",
-  "end": null,
+  "end": "2026-12-01T11:46:52Z",
   "own": true
  }
 }
