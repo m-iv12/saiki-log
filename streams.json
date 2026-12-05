@@ -15082,5 +15082,19 @@
   "own": false,
   "game": "テツるべnosh",
   "collabs": []
+ },
+ {
+  "id": "BWYu_omvTzk",
+  "title": "【METAPHOR RE FANTAZIO #1】最初の魔法はな～んだ　※ネタバレ注意【にじさんじ／佐伯イッテツ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-05T05:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=BWYu_omvTzk",
+  "thumb": "https://i.ytimg.com/vi/BWYu_omvTzk/mqdefault.jpg?v=6b139190",
+  "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+  "own": true,
+  "game": "METAPHOR RE FANTAZIO",
+  "collabs": []
  }
 ]
