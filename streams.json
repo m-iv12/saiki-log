@@ -15096,5 +15096,19 @@
   "own": true,
   "game": "METAPHOR RE FANTAZIO",
   "collabs": []
+ },
+ {
+  "id": "1_VzrOBymBc",
+  "title": "【DELTARUNE】イッテツがほぼ初見でデルタルーンを実況するそうです。【にじさんじ／佐伯イッテツ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-06T06:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=1_VzrOBymBc",
+  "thumb": "https://i.ytimg.com/vi/1_VzrOBymBc/mqdefault.jpg?v=6b14f580",
+  "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+  "own": true,
+  "game": "DELTARUNE",
+  "collabs": []
  }
 ]
