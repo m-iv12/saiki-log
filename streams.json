@@ -15110,5 +15110,19 @@
   "own": true,
   "game": "DELTARUNE",
   "collabs": []
+ },
+ {
+  "id": "b8k3lz32xSw",
+  "title": "この寒くなると食に興味を持ち始めるんですが、これって冬眠に備えてるんですかね？【にじさんじ／佐伯イッテツ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-07T11:30:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=b8k3lz32xSw",
+  "thumb": "https://i.ytimg.com/vi/b8k3lz32xSw/mqdefault.jpg?v=6b1696bc",
+  "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+  "own": true,
+  "game": "にじさんじ／佐伯イッテツ",
+  "collabs": []
  }
 ]
