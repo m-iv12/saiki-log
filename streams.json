@@ -15250,5 +15250,19 @@
   "own": true,
   "game": "同時視聴",
   "collabs": []
+ },
+ {
+  "id": "imsGgAEC9M4",
+  "title": "あなたのような最強になれますか…？【にじさんじ／佐伯イッテツ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-18T15:29:27Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=imsGgAEC9M4",
+  "thumb": "https://i.ytimg.com/vi/imsGgAEC9M4/mqdefault.jpg?v=6b255033",
+  "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+  "own": true,
+  "game": "にじさんじ／佐伯イッテツ",
+  "collabs": []
  }
 ]
