@@ -15236,5 +15236,19 @@
   "own": true,
   "game": "DELTARUNE #02後半",
   "collabs": []
+ },
+ {
+  "id": "A-RB_JzpPLA",
+  "title": "【同時視聴】俺も海賊王になりたいです。【にじさんじ／佐伯イッテツ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-18T11:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=A-RB_JzpPLA",
+  "thumb": "https://i.ytimg.com/vi/A-RB_JzpPLA/mqdefault.jpg?v=6b25073b",
+  "channel": "佐伯イッテツ / Saiki Ittetsu【にじさんじ】",
+  "own": true,
+  "game": "同時視聴",
+  "collabs": []
  }
 ]
